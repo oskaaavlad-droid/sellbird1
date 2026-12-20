@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1eb">
+  <meta name="description" content="Стиль АЖ — салон красоты в Москве. Парикмахерские услуги, ногтевой сервис, косметология и бережный уход. Запись по телефону.">
+  <title>Стиль АЖ — салон красоты в Москве</title>
+  <link rel="stylesheet" href="./styles.css?v=4">
+  <link rel="stylesheet" href="./interactions.css?v=3">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Стиль АЖ — на главную"><span>СТИЛЬ</span><span class="wordmark-mark">АЖ</span></a>
+    <nav class="main-nav" aria-label="Главная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#masters">Мастера</a>
+      <a href="#gallery">Работы</a>
+      <a href="#about">О салоне</a>
+      <a href="#visit">Контакты</a>
+    </nav>
+    <a class="header-booking" href="#booking">Запись <span aria-hidden="true">↗</span></a>
+    <a class="header-phone" href="tel:+79253206039">+7 925 320-60-39</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+      <span></span><span></span>
+    </button>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+    <a href="#services">Услуги</a><a href="#masters">Мастера</a><a href="#gallery">Работы</a><a href="#about">О салоне</a><a href="#visit">Контакты</a>
+    <a href="#booking">Оставить заявку</a>
+    <a href="tel:+79253206039">Позвонить в салон</a>
+  </nav>
+
+  <main id="main">
+    <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Салон красоты · Москва</p>
+        <h1 id="hero-title">Красота —<br>в своём <em>ритме</em></h1>
+        <p class="hero-description">Стрижки и окрашивание, ногтевой сервис, косметология. Выберите своего мастера и приходите за заботой о себе.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#booking">Оставить заявку <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#services">Посмотреть услуги <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta"><span>Ежедневно</span><span class="meta-dot" aria-hidden="true"></span><span>10:00–21:00</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Монограмма салона: только буквы АЖ в круге">
+        <img src="./assets/monogram-aj.svg?v=2" alt="АЖ в круге" fetchpriority="high">
+      </div>
+      <a class="scroll-note" href="#services"><span class="scroll-line"></span> Листайте ниже</a>
+    </section>
+
+    <section class="services section-wrap" id="services" aria-labelledby="services-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> Услуги</p><h2 id="services-title">Всё нужное.<br><em>В одном месте.</em></h2></div>
+        <p class="section-intro">От точной стрижки до ухода за кожей — выберите услугу, а мы поможем подобрать мастера.</p>
+      </div>
+      <div class="service-list">
+        <details class="service-card" id="hair">
+          <summary class="service-row"><span class="service-index">01</span><span class="service-name">Волосы</span><span class="service-detail">Стрижки · окрашивание · уход</span><span class="service-arrow" aria-hidden="true">+</span></summary>
+          <div class="service-expanded"><p>Парикмахерский зал: стрижки, укладки, окрашивание и профессиональный уход за волосами.</p><a class="text-link" href="#booking" data-booking-link data-service="Волосы">Записаться на услугу <span aria-hidden="true">↗</span></a></div>
+        </details>
+        <details class="service-card" id="nails">
+          <summary class="service-row"><span class="service-index">02</span><span class="service-name">Ногтевой сервис</span><span class="service-detail">Маникюр · педикюр · покрытие</span><span class="service-arrow" aria-hidden="true">+</span></summary>
+          <div class="service-expanded"><p>Маникюр, педикюр, аппаратные и комбинированные техники, покрытие и дизайн.</p><a class="text-link" href="#booking" data-booking-link data-service="Ногтевой сервис">Записаться на услугу <span aria-hidden="true">↗</span></a></div>
+        </details>
+        <details class="service-card" id="cosmetology">
+          <summary class="service-row"><span class="service-index">03</span><span class="service-name">Косметология</span><span class="service-detail">Уходы · массаж лица</span><span class="service-arrow" aria-hidden="true">+</span></summary>
+          <div class="service-expanded"><p>Косметологические уходы и техники массажа лица. Подбор процедуры и противопоказания обсудите со специалистом.</p><a class="text-link" href="#booking" data-booking-link data-service="Косметология">Задать вопрос мастеру <span aria-hidden="true">↗</span></a></div>
+        </details>
+        <details class="service-card" id="lashes">
+          <summary class="service-row"><span class="service-index">04</span><span class="service-name">Ресницы</span><span class="service-detail">Наращивание · ламинирование</span><span class="service-arrow" aria-hidden="true">+</span></summary>
+          <div class="service-expanded"><p>Наращивание ресниц, ламинирование и снятие. Детали и длительность процедуры уточняйте при записи.</p><a class="text-link" href="#booking" data-booking-link data-service="Ресницы">Записаться на услугу <span aria-hidden="true">↗</span></a></div>
+        </details>
+      </div>
+      <p class="service-footnote">Состав услуг и стоимость уточняйте при записи — актуальный прайс здесь не опубликован.</p>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-photo">
+        <img src="https://optim.tildacdn.com/tild3162-6464-4965-a634-346664363537/-/format/webp/SWezRcLTmsDkWBQdwgx0.jpg.webp" alt="Мастер салона во время работы" loading="lazy">
+        <span class="photo-note">Работа начинается с разговора</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> О салоне</p>
+        <h2 id="about-title">Сначала —<br><em>вы и ваши</em><br>пожелания</h2>
+        <p>В «Стиль АЖ» работают мастера парикмахерского зала, ногтевого сервиса и косметологии. Можно заранее обсудить результат, задать вопросы и выбрать удобное время.</p>
+        <div class="team-note"><span class="team-initials">АЖ</span><span><strong>Команда «Стиль АЖ»</strong><small>Познакомьтесь с мастером при записи</small></span></div>
+        <a class="text-link" href="tel:+79253206039">Подобрать мастера <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="masters section-wrap" id="masters" aria-labelledby="masters-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> Команда</p><h2 id="masters-title">Ваши мастера.<br><em>Ваш стиль.</em></h2></div>
+        <p class="section-intro">Запишитесь к конкретному специалисту или позвоните — администратор подскажет, кто подойдёт.</p>
+      </div>
+      <div class="master-grid">
+        <article class="master-card"><div class="master-avatar" aria-hidden="true"><span>МС</span></div><p class="master-specialty">Парикмахерский зал</p><h3>Мария Севастьянова</h3><a class="text-link" href="#booking" data-booking-link data-service="Волосы" data-master="Мария Севастьянова">Записаться к мастеру <span aria-hidden="true">↗</span></a></article>
+        <article class="master-card"><div class="master-avatar" aria-hidden="true"><span>ЛШ</span></div><p class="master-specialty">Ногтевой сервис</p><h3>Лилия Шагинян</h3><a class="text-link" href="#booking" data-booking-link data-service="Ногтевой сервис" data-master="Лилия Шагинян">Записаться к мастеру <span aria-hidden="true">↗</span></a></article>
+        <article class="master-card"><div class="master-avatar" aria-hidden="true"><span>ОП</span></div><p class="master-specialty">Косметология</p><h3>Ольга Прохорчук</h3><a class="text-link" href="#booking" data-booking-link data-service="Косметология" data-master="Ольга Прохорчук">Записаться к мастеру <span aria-hidden="true">↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="gallery section-wrap" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading gallery-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> Атмосфера</p><h2 id="gallery-title">Стиль в <em>деталях</em></h2></div><a class="text-link" href="https://t.me/salonstilaj" target="_blank" rel="noreferrer">Больше в Telegram <span aria-hidden="true">↗</span></a></div>
+      <div class="gallery-grid">
+        <button class="gallery-image gallery-image-large" type="button" data-gallery-image="https://static.tildacdn.com/tild3135-6334-4633-b237-626637386366/Oz0tVjrRmYE.jpg" aria-label="Открыть фото салона"><img src="https://static.tildacdn.com/tild3135-6334-4633-b237-626637386366/Oz0tVjrRmYE.jpg" alt="Интерьер салона Стиль АЖ" loading="lazy"><span class="gallery-zoom" aria-hidden="true">↗</span></button>
+        <button class="gallery-image" type="button" data-gallery-image="https://optim.tildacdn.com/tild3162-6464-4965-a634-346664363537/-/format/webp/SWezRcLTmsDkWBQdwgx0.jpg.webp" aria-label="Открыть фото работы мастера"><img src="https://optim.tildacdn.com/tild3162-6464-4965-a634-346664363537/-/format/webp/SWezRcLTmsDkWBQdwgx0.jpg.webp" alt="Работа мастера салона" loading="lazy"><span class="gallery-zoom" aria-hidden="true">↗</span></button>
+        <button class="gallery-image" type="button" data-gallery-image="https://optim.tildacdn.com/tild3933-3634-4163-a133-353331376661/-/format/webp/l59Wsr5CQyHw1aPhUjFR.jpg.webp" aria-label="Открыть фото мастера"><img src="https://optim.tildacdn.com/tild3933-3634-4163-a133-353331376661/-/format/webp/l59Wsr5CQyHw1aPhUjFR.jpg.webp" alt="Мастер салона Стиль АЖ" loading="lazy"><span class="gallery-zoom" aria-hidden="true">↗</span></button>
+        <button class="gallery-image" type="button" data-gallery-image="https://optim.tildacdn.com/tild3732-6164-4261-a562-636165333434/-/format/webp/collage.png.webp" aria-label="Открыть фото ногтевого сервиса"><img src="https://optim.tildacdn.com/tild3732-6164-4261-a562-636165333434/-/format/webp/collage.png.webp" alt="Пример работы ногтевого мастера" loading="lazy"><span class="gallery-zoom" aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section class="booking-panel" id="booking" aria-labelledby="booking-title">
+      <div class="booking-inner">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Запись в салон</p>
+        <h2 id="booking-title">Давайте выберем<br><em>удобное время</em></h2>
+        <p class="dialog-description" id="booking-hint">Заполните форму и проверьте текст заявки. Затем откройте SMS — сообщение уйдёт только после вашего подтверждения.</p>
+        <form class="booking-form" id="booking-form" method="post">
+          <label class="form-field">Как к вам обращаться<input name="name" autocomplete="name" required maxlength="60" placeholder="Ваше имя"></label>
+          <label class="form-field">Услуга<select name="service" required><option value="" disabled selected>Выберите услугу</option><option>Волосы</option><option>Ногтевой сервис</option><option>Косметология</option><option>Ресницы</option><option>Хочу проконсультироваться</option></select></label>
+          <div class="form-row">
+            <label class="form-field">Желаемая дата<input name="date" type="date"></label>
+            <label class="form-field">Удобное время<input name="time" type="time"></label>
+          </div>
+          <label class="form-field">Пожелания <span class="optional">необязательно</span><textarea name="note" rows="2" maxlength="240" placeholder="Например, желаемый мастер"></textarea></label>
+          <input type="hidden" name="master" value="">
+          <button class="button button-dark form-submit" type="submit">Подготовить SMS <span aria-hidden="true">↗</span></button>
+          <div class="booking-result" hidden aria-live="polite">
+            <h3 id="booking-result-title" tabindex="-1">Черновик готов</h3>
+            <p class="booking-result-note">Проверьте текст и откройте SMS, чтобы отправить заявку салону.</p>
+            <pre id="booking-message-preview"></pre>
+            <div class="result-actions"><a class="button button-dark" id="booking-sms-link" href="sms:+79253206039">Открыть SMS <span aria-hidden="true">↗</span></a><button class="text-link copy-message" type="button">Скопировать текст</button></div>
+            <a class="result-call" href="tel:+79253206039">Или позвонить: +7 925 320-60-39</a>
+          </div>
+          <p class="form-privacy">Данные не отправляются на сайт. SMS уйдёт только после вашего подтверждения в приложении.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="visit section-wrap" id="visit" aria-labelledby="visit-title">
+      <div class="visit-main">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Будем рады вас видеть</p>
+        <h2 id="visit-title">Ваше время<br><em>для себя</em></h2>
+        <a class="button button-dark" href="#booking">Оставить заявку <span aria-hidden="true">↗</span></a>
+        <a class="contact-call" href="tel:+79253206039">Или позвоните: +7 925 320-60-39</a>
+      </div>
+      <div class="visit-details">
+        <div class="visit-item"><span class="visit-label">Адрес</span><p>Москва, Щёлковское шоссе,<br>82, корпус 1</p><a class="text-link light-link" href="https://yandex.ru/maps/?text=Москва%2C%20Щёлковское%20шоссе%2C%2082%20к%201" target="_blank" rel="noreferrer">Построить маршрут <span aria-hidden="true">↗</span></a></div>
+        <div class="visit-item"><span class="visit-label">Часы работы</span><p>Ежедневно<br>10:00–21:00</p></div>
+        <div class="visit-item"><span class="visit-label">Телефон</span><a class="visit-phone" href="tel:+79253206039">+7 925 320-60-39</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark footer-mark" href="#top"><span>СТИЛЬ</span><span class="wordmark-mark">АЖ</span></a><span>Салон красоты · Москва</span><a href="https://t.me/salonstilaj" target="_blank" rel="noreferrer">Telegram ↗</a><a href="#visit">Адрес и контакты</a><span class="copyright">© Стиль АЖ</span></footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden><button type="button" class="lightbox-close" aria-label="Закрыть фото">×</button><img src="" alt=""></div>
+</body>
+</html>
