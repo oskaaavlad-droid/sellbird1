@@ -3,6 +3,7 @@ name: Publish Style AJ website
 on:
   push:
     branches:
+      - main
       - arena/4b81e85a-sellbird1
     paths:
       - "site/**"
