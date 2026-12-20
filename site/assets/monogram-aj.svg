@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Монограмма АЖ</title>
+  <desc id="desc">Буквы АЖ внутри тонкого круглого контура</desc>
+  <circle cx="450" cy="450" r="334" fill="none" stroke="#713d39" stroke-width="3"/>
+  <text x="450" y="473" text-anchor="middle" dominant-baseline="middle" fill="#713d39" font-family="Georgia, 'Times New Roman', serif" font-size="176" font-weight="400" letter-spacing="5">АЖ</text>
+</svg>
